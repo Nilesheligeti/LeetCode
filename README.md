@@ -29,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
