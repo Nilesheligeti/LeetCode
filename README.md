@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nilesheligeti/LeetCode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Nilesheligeti/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## String
 |  |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Nilesheligeti/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Nilesheligeti/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Nilesheligeti/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 ## Trie
 |  |
 | ------- |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 ## Linked List
 |  |
 | ------- |
