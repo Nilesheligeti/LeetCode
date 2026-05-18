@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Nilesheligeti/LeetCode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0053-maximum-subarray) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -109,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
