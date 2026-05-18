@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Nilesheligeti/LeetCode/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0029-divide-two-integers) |
+## Binary Search
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
