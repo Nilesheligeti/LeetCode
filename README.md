@@ -15,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/Nilesheligeti/LeetCode/tree/master/0012-integer-to-roman) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## String
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Nilesheligeti/LeetCode/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/Nilesheligeti/LeetCode/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/Nilesheligeti/LeetCode/tree/master/0014-longest-common-prefix) |
 ## Trie
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/Nilesheligeti/LeetCode/tree/master/0012-integer-to-roman) |
 ## Two Pointers
 |  |
 | ------- |
