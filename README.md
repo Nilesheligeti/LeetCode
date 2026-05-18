@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nilesheligeti/LeetCode/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Nilesheligeti/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
 ## Two Pointers
 |  |
 | ------- |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nilesheligeti/LeetCode/tree/master/0035-search-insert-position) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
