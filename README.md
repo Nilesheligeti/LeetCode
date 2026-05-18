@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0088-merge-sorted-array) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Nilesheligeti/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Nilesheligeti/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Linked List
 |  |
 | ------- |
