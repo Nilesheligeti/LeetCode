@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nilesheligeti/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Nilesheligeti/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0136-single-number) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Nilesheligeti/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0136-single-number) |
 ## Binary Search
 |  |
 | ------- |
