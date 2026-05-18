@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Nilesheligeti/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0018-4sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0018-4sum) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -38,4 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0009-palindrome-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0018-4sum) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
