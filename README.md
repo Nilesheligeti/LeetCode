@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Nilesheligeti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Nilesheligeti/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
 ## Hash Table
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Nilesheligeti/LeetCode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -148,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0070-climbing-stairs) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
