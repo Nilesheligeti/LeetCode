@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Nilesheligeti/LeetCode/tree/master/0204-count-primes) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [1306-jump-game-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/1306-jump-game-iii) |
 | [1340-jump-game-v](https://github.com/Nilesheligeti/LeetCode/tree/master/1340-jump-game-v) |
 | [1345-jump-game-iv](https://github.com/Nilesheligeti/LeetCode/tree/master/1345-jump-game-iv) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/Nilesheligeti/LeetCode/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -318,4 +320,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Nilesheligeti/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
