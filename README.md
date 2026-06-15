@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Nilesheligeti/LeetCode/tree/master/0204-count-primes) |
+| [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Nilesheligeti/LeetCode/tree/master/0735-asteroid-collision) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [1871-jump-game-vii](https://github.com/Nilesheligeti/LeetCode/tree/master/1871-jump-game-vii) |
 ## Prefix Sum
 |  |
@@ -354,4 +356,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nilesheligeti/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Nilesheligeti/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
