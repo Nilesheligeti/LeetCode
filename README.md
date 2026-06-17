@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Nilesheligeti/LeetCode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3614-process-string-with-special-operations-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3614-process-string-with-special-operations-ii) |
 ## Trie
 |  |
 | ------- |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Nilesheligeti/LeetCode/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/Nilesheligeti/LeetCode/tree/master/0735-asteroid-collision) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nilesheligeti/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3614-process-string-with-special-operations-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3614-process-string-with-special-operations-ii) |
 ## Memoization
 |  |
 | ------- |
