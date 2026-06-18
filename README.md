@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Nilesheligeti/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nilesheligeti/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Nilesheligeti/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0169-majority-element) |
 | [1340-jump-game-v](https://github.com/Nilesheligeti/LeetCode/tree/master/1340-jump-game-v) |
 | [2126-destroying-asteroids](https://github.com/Nilesheligeti/LeetCode/tree/master/2126-destroying-asteroids) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Nilesheligeti/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nilesheligeti/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -268,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Nilesheligeti/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
@@ -391,4 +395,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Nilesheligeti/LeetCode/tree/master/0901-online-stock-span) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
