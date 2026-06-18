@@ -10,22 +10,18 @@
  */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-        int len=0;
-        ListNode temp=head;
-        while(temp!=null){
-            len++;
-            temp=temp.next;
+        ListNode fast=head;
+        for(int i=0;i<n;i++)fast=fast.next;
+        if(fast == null) {
+            return head.next;
         }
 
-        temp=head;
-        if(len==1)return null;
-        for(int i=1;i<len-n;i++){
-            temp=temp.next;
+        ListNode slow=head;
+        while(fast.next!=null){
+            slow=slow.next;
+            fast=fast.next;
         }
-        if((len-n)!=0)temp.next=temp.next.next;
-        if((len-n)==0)head=temp.next;
-
-
+        slow.next=slow.next.next;
         return head;
     }
 }
