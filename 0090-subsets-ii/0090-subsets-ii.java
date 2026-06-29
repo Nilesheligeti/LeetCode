@@ -1,20 +1,19 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
-        Set<List<Integer>>list=new HashSet<>();
         Arrays.sort(nums);
-        powerset(nums,list,0,new ArrayList<>());
-        return new ArrayList<>(list);
-    }
+        List<List<Integer>>ans=new ArrayList<>();
 
-    public void powerset(int[] nums,Set<List<Integer>>list,int idx,List<Integer>al){
-        if(idx==nums.length){
-            list.add(new ArrayList<>(al));
-            return;
-        }
+        subsets(nums,0,ans,new ArrayList<>());
+        return ans;
+   }
 
-        powerset(nums,list,idx+1,al);
-        al.add(nums[idx]);
-        powerset(nums,list,idx+1,al);
-        al.remove(al.size()-1);
+   public void subsets(int[] nums,int ind,List<List<Integer>>ans,List<Integer>list){
+    ans.add(new ArrayList<>(list));
+    for(int i=ind;i<nums.length;i++){
+        if(i>ind && nums[i]==nums[i-1])continue;
+        list.add(nums[i]);
+        subsets(nums,i+1,ans,list);
+        list.remove(list.size()-1);
     }
+   }
 }
