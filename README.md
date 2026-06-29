@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Nilesheligeti/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Nilesheligeti/LeetCode/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/Nilesheligeti/LeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/Nilesheligeti/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Nilesheligeti/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Nilesheligeti/LeetCode/tree/master/0069-sqrtx) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Nilesheligeti/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Nilesheligeti/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/Nilesheligeti/LeetCode/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/Nilesheligeti/LeetCode/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0234-palindrome-linked-list) |
