@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Nilesheligeti/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Nilesheligeti/LeetCode/tree/master/0326-power-of-three) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Nilesheligeti/LeetCode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1840-maximum-building-height](https://github.com/Nilesheligeti/LeetCode/tree/master/1840-maximum-building-height) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Nilesheligeti/LeetCode/tree/master/0326-power-of-three) |
 ## String Matching
 |  |
 | ------- |
