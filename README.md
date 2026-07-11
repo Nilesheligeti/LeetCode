@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Nilesheligeti/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nilesheligeti/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2540-minimum-common-value](https://github.com/Nilesheligeti/LeetCode/tree/master/2540-minimum-common-value) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Nilesheligeti/LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2126-destroying-asteroids](https://github.com/Nilesheligeti/LeetCode/tree/master/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Nilesheligeti/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/Nilesheligeti/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
 | [1572-matrix-diagonal-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Nilesheligeti/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Divide and Conquer
 |  |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Nilesheligeti/LeetCode/tree/master/0735-asteroid-collision) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nilesheligeti/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3614-process-string-with-special-operations-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3614-process-string-with-special-operations-ii) |
 ## Memoization
 |  |
@@ -585,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/Nilesheligeti/LeetCode/tree/master/3620-network-recovery-pathways) |
 ## Monotonic Queue
