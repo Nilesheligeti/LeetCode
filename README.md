@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Nilesheligeti/LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Nilesheligeti/LeetCode/tree/master/0342-power-of-four) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nilesheligeti/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0338-counting-bits](https://github.com/Nilesheligeti/LeetCode/tree/master/0338-counting-bits) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nilesheligeti/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1301-number-of-paths-with-max-score](https://github.com/Nilesheligeti/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
 | [1340-jump-game-v](https://github.com/Nilesheligeti/LeetCode/tree/master/1340-jump-game-v) |
