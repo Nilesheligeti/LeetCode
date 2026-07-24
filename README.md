@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Nilesheligeti/LeetCode/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
+| [0506-relative-ranks](https://github.com/Nilesheligeti/LeetCode/tree/master/0506-relative-ranks) |
 | [0705-design-hashset](https://github.com/Nilesheligeti/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Nilesheligeti/LeetCode/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/Nilesheligeti/LeetCode/tree/master/0735-asteroid-collision) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Nilesheligeti/LeetCode/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Nilesheligeti/LeetCode/tree/master/0506-relative-ranks) |
 | [0977-squares-of-a-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nilesheligeti/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1288-remove-covered-intervals](https://github.com/Nilesheligeti/LeetCode/tree/master/1288-remove-covered-intervals) |
@@ -684,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Nilesheligeti/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [0506-relative-ranks](https://github.com/Nilesheligeti/LeetCode/tree/master/0506-relative-ranks) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Nilesheligeti/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/Nilesheligeti/LeetCode/tree/master/3620-network-recovery-pathways) |
