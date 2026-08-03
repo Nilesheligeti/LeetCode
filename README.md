@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Nilesheligeti/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0169-majority-element) |
@@ -507,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nilesheligeti/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/Nilesheligeti/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/Nilesheligeti/LeetCode/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/Nilesheligeti/LeetCode/tree/master/0397-integer-replacement) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nilesheligeti/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
