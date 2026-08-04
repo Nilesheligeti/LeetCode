@@ -1,28 +1,23 @@
 class Solution {
     public boolean isIsomorphic(String s, String t) {
-        if (s.length() != t.length()) {
-            return false;
-        }
+        Map<Character,Character>mp=new HashMap<>();
+        Map<Character,Character>rev=new HashMap<>();
 
-        // Arrays to store character mappings for all ASCII characters
-        char[] mapST = new char[256]; // s -> t
-        char[] mapTS = new char[256]; // t -> s
+        for(int i=0;i<s.length();i++){
+            char ch1=s.charAt(i);
+            char ch2=t.charAt(i);
 
-        for (int i = 0; i < s.length(); i++) {
-            char c1 = s.charAt(i);
-            char c2 = t.charAt(i);
-
-            // If both characters are not mapped yet, create the mapping
-            if (mapST[c1] == 0 && mapTS[c2] == 0) {
-                mapST[c1] = c2;
-                mapTS[c2] = c1;
+            if(mp.containsKey(ch1)){
+                if(mp.get(ch1)!=ch2)return false;
             }
-            // If existing mapping does not match, strings are not isomorphic
-            else if (mapST[c1] != c2 || mapTS[c2] != c1) {
-                return false;
+            else{
+                if(rev.containsKey(ch2))return false;
+                else {
+                    mp.put(ch1,ch2);
+                    rev.put(ch2,ch1);
+                }
             }
-        }
-
-        return true;
+            
+        }return true;
     }
 }
