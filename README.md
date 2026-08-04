@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Nilesheligeti/LeetCode/tree/master/0455-assign-cookies) |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/Nilesheligeti/LeetCode/tree/master/0506-relative-ranks) |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [2540-minimum-common-value](https://github.com/Nilesheligeti/LeetCode/tree/master/2540-minimum-common-value) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3161-block-placement-queries](https://github.com/Nilesheligeti/LeetCode/tree/master/3161-block-placement-queries) |
@@ -500,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Nilesheligeti/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Dynamic Programming
 |  |
@@ -666,10 +669,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [3161-block-placement-queries](https://github.com/Nilesheligeti/LeetCode/tree/master/3161-block-placement-queries) |
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [3161-block-placement-queries](https://github.com/Nilesheligeti/LeetCode/tree/master/3161-block-placement-queries) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Greedy
@@ -731,6 +736,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Counting Sort
 |  |
@@ -770,4 +776,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Nilesheligeti/LeetCode/tree/master/0056-merge-intervals) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
