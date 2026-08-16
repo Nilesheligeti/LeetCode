@@ -1,23 +1,14 @@
 class Solution {
     public int climbStairs(int n) {
-            // Base cases:
-        // n = 1 -> 1 way
-        // n = 2 -> 2 ways
-        if (n <= 2) {
-            return n;
+        int a = 1;
+        int b = 1;
+
+        for(int i = 2; i <= n; i++) {
+            int c = a + b;
+            a = b;
+            b = c;
         }
 
-        // This follows Fibonacci sequence:
-        // ways(n) = ways(n-1) + ways(n-2)
-        int first = 1;   // ways to climb 1 step
-        int second = 2;  // ways to climb 2 steps
-
-        for (int i = 3; i <= n; i++) {
-            int current = first + second;
-            first = second;
-            second = current;
-        }
-
-        return second;
+        return b;
     }
 }
