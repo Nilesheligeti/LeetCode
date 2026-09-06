@@ -309,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/Nilesheligeti/LeetCode/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nilesheligeti/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Nilesheligeti/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Nilesheligeti/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Nilesheligeti/LeetCode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1840-maximum-building-height](https://github.com/Nilesheligeti/LeetCode/tree/master/1840-maximum-building-height) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Nilesheligeti/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Nilesheligeti/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Nilesheligeti/LeetCode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Nilesheligeti/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## String Matching
 |  |
 | ------- |
@@ -513,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Nilesheligeti/LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Nilesheligeti/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0397-integer-replacement](https://github.com/Nilesheligeti/LeetCode/tree/master/0397-integer-replacement) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Nilesheligeti/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Nilesheligeti/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
