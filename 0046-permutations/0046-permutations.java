@@ -1,31 +1,32 @@
 class Solution {
-    public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>>ans=new ArrayList<>();
+    static List<List<Integer>>ans=new ArrayList<>();
 
-        permutations(nums,0,ans);
+    public List<List<Integer>> permute(int[] nums) {
+        int n=nums.length;
+        ans.clear();
+        boolean[] visit=new boolean[n+1];
+        per(nums,n,new ArrayList<>(),visit);
+
         return ans;
+
     }
 
-    public void permutations(int[] nums,int ind,List<List<Integer>>ans){
-        if(ind==nums.length){
-            List<Integer>list=new ArrayList<>();
-            for(int i=0;i<nums.length;i++){
-                list.add(nums[i]);
-            }
-            ans.add(new ArrayList<>(list));
+    void per(int[] nums,int n,List<Integer>al,boolean[] v){
+        if(al.size()==n){
+            ans.add(new ArrayList<>(al));
             return;
         }
 
-        for(int i=ind;i<nums.length;i++){
-            swap(i,ind,nums);
-            permutations(nums,ind+1,ans);
-            swap(i,ind,nums);
+        for(int i=0;i<n;i++){
+            if(!v[i]){
+                v[i]=true;
+                al.add(nums[i]);
+                per(nums,n,al,v);
+                al.remove(al.size()-1);
+                v[i]=false;
+            }
         }
-    }
 
-    public void swap(int i,int j,int[] nums){
-        int temp=nums[i];
-        nums[i]=nums[j];
-        nums[j]=temp;
+
     }
 }
