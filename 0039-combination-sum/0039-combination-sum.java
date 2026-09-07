@@ -1,25 +1,28 @@
 class Solution {
+    static List<List<Integer>>ans=new ArrayList<>();
+
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        List<List<Integer>>ans=new ArrayList<>();
-        function(candidates,target,0,ans,new ArrayList<>());
+        int n=candidates.length;
+        ans.clear();
+        subsets(candidates,n,0,target,new ArrayList<>());
         return ans;
+        
     }
 
-
-    public void function(int[] candidates,int tar,int ind,List<List<Integer>>ans,List<Integer>list){
-        if(ind==candidates.length){
+    public void subsets(int[] nums,int n,int idx,int tar,List<Integer>ls){
+        if(idx==n){
             if(tar==0){
-                ans.add(new ArrayList<>(list));
+                ans.add(new ArrayList<>(ls));
             }
             return;
         }
 
-
-        if(candidates[ind]<=tar){
-            list.add(candidates[ind]);
-            function(candidates,tar-candidates[ind],ind,ans,list);
-            list.remove(list.size()-1);
+        if(nums[idx]<=tar){
+            ls.add(nums[idx]);
+            subsets(nums,n,idx,tar-nums[idx],ls);
+            ls.remove(ls.size()-1);
         }
-        function(candidates,tar,ind+1,ans,list);
+
+        subsets(nums,n,idx+1,tar,ls);
     }
 }
