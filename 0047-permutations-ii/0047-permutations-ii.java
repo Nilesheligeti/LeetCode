@@ -1,30 +1,35 @@
 class Solution {
+    static Set<List<Integer>>ans=new HashSet<>();
+
     public List<List<Integer>> permuteUnique(int[] nums) {
-        Set<List<Integer>>ans=new HashSet<>();
-        //Arrays.sort(nums);
-        permutate(nums,0,ans);
+        ans.clear();
+        Arrays.sort(nums);
+        permute(0,nums,nums.length);
         return new ArrayList<>(ans);
     }
 
-    public void permutate(int[] nums,int ind,Set<List<Integer>>ans){
-        if(ind==nums.length){
-            List<Integer>list=new ArrayList<>();
-            for(int i=0;i<nums.length;i++){
-                list.add(nums[i]);
+    void permute(int ind,int[] nums,int n){
+        if(ind==n){
+            List<Integer>ls=new ArrayList<>();
+            for(int i=0;i<n;i++){
+                ls.add(nums[i]);
             }
-            ans.add(list);
+            ans.add(ls);
+            return;
         }
 
-        for(int i=ind;i<nums.length;i++){
+        for(int i=ind;i<n;i++){
             swap(i,ind,nums);
-            permutate(nums,ind+1,ans);
+            permute(ind+1,nums,n);
             swap(i,ind,nums);
         }
     }
 
-    public void swap(int i,int j,int[] nums){
-        int temp=nums[i];
-        nums[i]=nums[j];
-        nums[j]=temp;
+    void swap(int i,int j,int[] nums){
+        
+            int temp=nums[i];
+            nums[i]=nums[j];
+            nums[j]=temp;
+          
     }
 }
