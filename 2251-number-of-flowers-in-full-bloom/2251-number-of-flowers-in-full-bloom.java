@@ -28,7 +28,7 @@ class Solution {
     static int floor(int[] st,int id,int m){
         int l=0,h=m-1;
         while(l<=h){
-            int mid=l+(h-l)/2;
+            int mid=(l+h)/2;
             if(st[mid]<=id)l=mid+1;
             else h=mid-1;
         }
@@ -38,7 +38,7 @@ class Solution {
     static int floor1(int[] end,int id,int m){
         int l=0,h=m-1;
         while(l<=h){
-            int mid=l+(h-l)/2;
+            int mid=(l+h )/2;
             if(end[mid]<id)l=mid+1;
             else h=mid-1;
         }
