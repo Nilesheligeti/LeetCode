@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Nilesheligeti/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0410-split-array-largest-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/Nilesheligeti/LeetCode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nilesheligeti/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/Nilesheligeti/LeetCode/tree/master/0455-assign-cookies) |
@@ -546,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Nilesheligeti/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Nilesheligeti/LeetCode/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/Nilesheligeti/LeetCode/tree/master/0493-reverse-pairs) |
 | [0713-subarray-product-less-than-k](https://github.com/Nilesheligeti/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/Nilesheligeti/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -604,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Nilesheligeti/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Nilesheligeti/LeetCode/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/Nilesheligeti/LeetCode/tree/master/0397-integer-replacement) |
+| [0410-split-array-largest-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Nilesheligeti/LeetCode/tree/master/0647-palindromic-substrings) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nilesheligeti/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1301-number-of-paths-with-max-score](https://github.com/Nilesheligeti/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
@@ -762,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Nilesheligeti/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Nilesheligeti/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Nilesheligeti/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [1732-find-the-highest-altitude](https://github.com/Nilesheligeti/LeetCode/tree/master/1732-find-the-highest-altitude) |
@@ -791,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Nilesheligeti/LeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0397-integer-replacement](https://github.com/Nilesheligeti/LeetCode/tree/master/0397-integer-replacement) |
 | [0402-remove-k-digits](https://github.com/Nilesheligeti/LeetCode/tree/master/0402-remove-k-digits) |
+| [0410-split-array-largest-sum](https://github.com/Nilesheligeti/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Nilesheligeti/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Nilesheligeti/LeetCode/tree/master/0561-array-partition) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Nilesheligeti/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
