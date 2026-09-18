@@ -1,33 +1,40 @@
 class Solution {
     public int shipWithinDays(int[] weights, int days) {
-        int max=Integer.MIN_VALUE;
-        int sum=0;
+        int low=0;
+        int high=0;
+
         for(int i=0;i<weights.length;i++){
-            max=Math.max(max,weights[i]);
-            sum+=weights[i];
+            low=Math.max(low,weights[i]);
+            high+=weights[i];
         }
 
-        int low=max;
-        int high=sum;
+        int ans=0;
+
         while(low<=high){
             int mid=(low+high)/2;
-            int day=fun(weights,mid);
-            if(day<=days)high=mid-1;
+            int reqdays=func(weights,mid);
+            if(reqdays<=days){
+                ans=mid;
+                high=mid-1;
+                
+            }
             else low=mid+1;
         }
-        return low;
+        return ans;
     }
 
 
-    int fun(int[] weights,int mid){
+    int func(int[] weights,int mid){
+        int sum=0;
         int day=1;
-        long sum=0;
         for(int i=0;i<weights.length;i++){
             if(sum+weights[i]>mid){
                 day++;
                 sum=weights[i];
             }
-            else sum+=weights[i];
+            else{
+                sum+=weights[i];
+            }
         }
         return day;
     }
