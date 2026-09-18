@@ -1,31 +1,38 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
+        int low=1;
+        int max=0;
         int n=piles.length;
-
-        int max=Integer.MIN_VALUE;
         for(int i=0;i<n;i++){
             max=Math.max(max,piles[i]);
         }
-        int low=1,high=max;
-        long reqtime=0;
 
+        int high=max;
+
+        long t_sum=0;
+
+        long ans=0;
 
         while(low<=high){
             int mid=(low+high)/2;
-             reqtime=fun(piles,mid);
+            long reqtime=func(piles,mid);
             if(reqtime<=h){
+                ans=mid;
                 high=mid-1;
             }
             else low=mid+1;
         }
-        return low;
+
+        return (int)ans;
+
     }
 
-    public long fun(int[] piles,int mid){
-        long t_h=0;
+
+    long func(int[] piles,int m){
+        long t_sum=0;
         for(int i=0;i<piles.length;i++){
-            t_h+=(piles[i]+mid-1)/mid;
+            t_sum+=(piles[i]+m-1)/m;
         }
-        return t_h;
+        return t_sum;
     }
 }
