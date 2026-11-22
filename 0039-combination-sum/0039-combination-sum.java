@@ -1,28 +1,23 @@
 class Solution {
-    static List<List<Integer>>ans=new ArrayList<>();
-
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        int n=candidates.length;
-        ans.clear();
-        subsets(candidates,n,0,target,new ArrayList<>());
+        List<List<Integer>>ans=new ArrayList<>();
+        Candidatesum(candidates,target,0,ans,new ArrayList<>());
         return ans;
-        
     }
 
-    public void subsets(int[] nums,int n,int idx,int tar,List<Integer>ls){
-        if(idx==n){
+    public void Candidatesum(int[] nums,int tar,int idx,List<List<Integer>>ans,List<Integer>temp){
+        if(idx==nums.length){
             if(tar==0){
-                ans.add(new ArrayList<>(ls));
-            }
-            return;
+                ans.add(new ArrayList<>(temp));
+            }return;
         }
 
         if(nums[idx]<=tar){
-            ls.add(nums[idx]);
-            subsets(nums,n,idx,tar-nums[idx],ls);
-            ls.remove(ls.size()-1);
+            temp.add(nums[idx]);
+            Candidatesum(nums,tar-nums[idx],idx,ans,temp);
+            temp.remove(temp.size()-1);
         }
 
-        subsets(nums,n,idx+1,tar,ls);
+        Candidatesum(nums,tar,idx+1,ans,temp);
     }
 }
