@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Nilesheligeti/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Nilesheligeti/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Nilesheligeti/LeetCode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nilesheligeti/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Nilesheligeti/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Nilesheligeti/LeetCode/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Nilesheligeti/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Nilesheligeti/LeetCode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Nilesheligeti/LeetCode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Nilesheligeti/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/Nilesheligeti/LeetCode/tree/master/0168-excel-sheet-column-title) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Nilesheligeti/LeetCode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nilesheligeti/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Nilesheligeti/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Nilesheligeti/LeetCode/tree/master/0100-same-tree) |
@@ -580,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Nilesheligeti/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Nilesheligeti/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Nilesheligeti/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Nilesheligeti/LeetCode/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Nilesheligeti/LeetCode/tree/master/0085-maximal-rectangle) |
 | [1260-shift-2d-grid](https://github.com/Nilesheligeti/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/Nilesheligeti/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
@@ -662,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Nilesheligeti/LeetCode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Nilesheligeti/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Nilesheligeti/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Nilesheligeti/LeetCode/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Nilesheligeti/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Nilesheligeti/LeetCode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Nilesheligeti/LeetCode/tree/master/0216-combination-sum-iii) |
