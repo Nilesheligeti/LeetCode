@@ -13,36 +13,13 @@ class Solution {
         if(list1==null)return list2;
         if(list2==null)return list1;
 
-        ListNode dummy=new ListNode(101);
-        ListNode head=dummy;
-
-        ListNode temp1=list1;
-        ListNode temp2=list2;
-
-        while(temp1!=null && temp2!=null){
-            if(temp1.val <= temp2.val){
-                dummy.next=temp1;
-                temp1=temp1.next;
-            }
-            else{
-                dummy.next=temp2;
-                temp2=temp2.next;
-            }
-            dummy=dummy.next;
+        if(list1.val<=list2.val){
+            list1.next=mergeTwoLists(list1.next,list2);
+            return list1;
         }
-
-        while(temp1!=null){
-            dummy.next=temp1;
-            temp1=temp1.next;
-            dummy=dummy.next;
+        else{
+            list2.next=mergeTwoLists(list1,list2.next);
+            return list2;
         }
-
-        while(temp2!=null){
-            dummy.next=temp2;
-            temp2=temp2.next;
-            dummy=dummy.next;
-        }
-
-        return head.next;
     }
 }
