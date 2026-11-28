@@ -10,17 +10,14 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        ListNode curr=head;
-        ListNode temp=head;
-        ListNode prev=null;
+        return Reverse(head,null);
+    }
 
-        while(temp!=null){
-            temp=temp.next;
-            curr.next=prev;
-            prev=curr;
-            curr=temp;
-        }
+    public ListNode Reverse(ListNode curr,ListNode prev){
+        if(curr==null)return prev;
+        ListNode nn=curr.next;
+        curr.next=prev;
 
-        return prev;
+        return Reverse(nn,curr);
     }
 }
