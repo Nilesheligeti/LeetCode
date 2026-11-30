@@ -10,39 +10,37 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        ListNode fast=head;
+        if(head==null || head.next==null)return true;
         ListNode slow=head;
+        ListNode fast=head;
         while(fast.next!=null && fast.next.next!=null){
-            fast=fast.next.next;
             slow=slow.next;
-
+            fast=fast.next.next;
         }
-        ListNode newhead=reverse(slow.next);
-        ListNode first=head;
-        ListNode second=newhead;
+        ListNode secondhead=reverse(slow.next);
+        ListNode firsthead=head;
 
-        while(second!=null){
-            if(first.val!=second.val)return false;
-
-            first=first.next;
-            second=second.next;
+        while(secondhead!=null){
+            if(firsthead.val != secondhead.val)return false;
+            firsthead=firsthead.next;
+            secondhead=secondhead.next;
         }
+
         return true;
-
     }
 
     public ListNode reverse(ListNode head){
         ListNode temp=head;
         ListNode prev=null;
-        
-
+        ListNode curr=head;
         while(temp!=null){
-            ListNode front=temp.next;
-            temp.next=prev;
-            prev=temp;
-            temp=front;
-        }
+            temp=temp.next;
+            curr.next=prev;
+            prev=curr;
+            curr=temp;
 
+        }
         return prev;
+
     }
 }
