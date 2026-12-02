@@ -12,17 +12,18 @@ class Solution {
     public ListNode oddEvenList(ListNode head) {
         if(head==null || head.next==null)return head;
         ListNode odd=head;
-        ListNode even=head.next;
-        ListNode oddeven=head.next;
+        ListNode even_head=head.next;
+        ListNode even=even_head;
 
         while(even!=null && even.next!=null){
-            odd.next=odd.next.next;
-            even.next=even.next.next;
-
+            odd.next=even.next;
             odd=odd.next;
+
+            even.next=odd.next;
             even=even.next;
         }
-        odd.next=oddeven;
+
+        odd.next=even_head;
         return head;
     }
 }
