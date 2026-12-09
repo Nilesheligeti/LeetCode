@@ -14,18 +14,18 @@
  * }
  */
 class Solution {
-    List<Integer>list=new ArrayList<>();
-
+    List<Integer>ans=new ArrayList<>();
     public List<Integer> rightSideView(TreeNode root) {
         int level=0;
+        ans.clear();
         RightView(root,level);
-        return list;
+        return ans;
     }
 
-    public void RightView(TreeNode root,int level){
+    void RightView(TreeNode root,int level){
         if(root==null)return;
-        if(level==list.size()){
-            list.add(root.val);
+        if(level==ans.size()){
+            ans.add(root.val);
         }
         RightView(root.right,level+1);
         RightView(root.left,level+1);
