@@ -20,22 +20,17 @@ class Solution {
 
         Queue<TreeNode>q=new LinkedList<>();
         q.add(root);
-
-        while(!q.isEmpty()){
-            int size=q.size();
+        while(q.size()>0){
             List<Integer>al=new ArrayList<>();
-
-            for(int i=0;i<size;i++){
-                TreeNode node=q.poll();
-                al.add(node.val);
-                if(node.left!=null)q.add(node.left);
-                if(node.right!=null)q.add(node.right);
+            int n=q.size();
+            for(int i=0;i<n;i++){
+                TreeNode curr=q.poll();
+                al.add(curr.val);
+                if(curr.left!=null)q.add(curr.left);
+                if(curr.right!=null)q.add(curr.right);
             }
             ans.add(al);
-
         }
         return ans;
-
-
     }
 }
