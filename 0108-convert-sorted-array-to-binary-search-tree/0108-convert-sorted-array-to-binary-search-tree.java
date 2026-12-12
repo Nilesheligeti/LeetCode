@@ -15,19 +15,17 @@
  */
 class Solution {
     public TreeNode sortedArrayToBST(int[] nums) {
-        return buildBST(nums, 0, nums.length - 1);
+        return createBST(nums,0,nums.length-1);
     }
 
-    private TreeNode buildBST(int[] nums, int left, int right) {
-        if (left > right) return null;
+    TreeNode createBST(int[]nums,int st,int end){
+        if(st>end)return null;
 
-        int mid = left + (right - left) / 2;
+        int mid=(st+end)/2;
+        TreeNode root=new TreeNode(nums[mid]);
 
-        TreeNode root = new TreeNode(nums[mid]);
-
-        root.left = buildBST(nums, left, mid - 1);
-        root.right = buildBST(nums, mid + 1, right);
-
+        root.left=createBST(nums,st,mid-1);
+        root.right=createBST(nums,mid+1,end);
         return root;
     }
 }
